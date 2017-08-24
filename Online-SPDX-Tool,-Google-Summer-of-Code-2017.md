@@ -15,12 +15,12 @@ The Software Package Data Exchange ([SPDX](https://spdx.org)) specification is a
     * Upgrade the java tool for a more regressive check on error and file formats. [3], [4], [5] 
     * Avoid `System.exit` call from the java tools to keep Django server from exiting abruptly. [6]
 
-[1] : https://github.com/spdx/tools/pull/96  
-[2] : https://github.com/spdx/tools/pull/100  
-[3] : https://github.com/spdx/tools/pull/102  
-[4] : https://github.com/spdx/tools/pull/103  
-[5] : https://github.com/spdx/tools/pull/104  
-[6] : https://github.com/spdx/tools/pull/106  
+    [1] : https://github.com/spdx/tools/pull/96  
+    [2] : https://github.com/spdx/tools/pull/100  
+    [3] : https://github.com/spdx/tools/pull/102  
+    [4] : https://github.com/spdx/tools/pull/103  
+    [5] : https://github.com/spdx/tools/pull/104  
+    [6] : https://github.com/spdx/tools/pull/106  
 
 ## Working of the tool
 
@@ -51,7 +51,7 @@ The API works the same way as the above tools. You can find about the file input
 
 ## My Work
 
-Here is the [list of commits](https://github.com/spdx/spdx-online-tools/commits?author=rtgdk) to spdx-online-tools and here is the [list of pull request](https://github.com/spdx/tools/pulls?q=is%3Apr+is%3Aclosed+author%3Artgdk) made during Google Summer of Code 2017.
+Here is the [list of commits](https://github.com/spdx/spdx-online-tools/commits?author=rtgdk) to spdx-online-tools and here is the [list of merged pull request](https://github.com/spdx/tools/pulls?q=is%3Apr+is%3Aclosed+author%3Artgdk) made during Google Summer of Code 2017.
 
 You can find more about the tool with installation instruction from this [README](https://github.com/spdx/spdx-online-tools/blob/master/README.md)
 
