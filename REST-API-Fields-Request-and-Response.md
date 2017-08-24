@@ -12,7 +12,10 @@
 * `status` : Http Response Status
       
 **Example**
-`curl -X POST -u <admin>:<password> -F "file=@<fileInput>" -H "Accept: application/json" http://localhost:8000/api/validate/ | json_pp`
+```bash
+curl -X POST -u <admin>:<password> -F "file=@<fileInput>" -H "Accept: application/json" http://localhost:8000/api/validate/ | json_pp
+```  
+
 ## Compare Tool
 **Url**
 > /api/compare/
@@ -28,7 +31,10 @@
 * `status` : Http Response Status
 
 **Example**
-`curl -X POST -u <admin>:<password> -F "file1=@<fileInput1>" -F "file2=<fileInput2>" -F "rfilename=<resultFileName>" -H "Accept: application/json" http://localhost:8000/api/compare/ | json_pp`
+```bash
+curl -X POST -u <admin>:<password> -F "file1=@<fileInput1>" -F "file2=<fileInput2>" -F "rfilename=<resultFileName>" -H "Accept: application/json" http://localhost:8000/api/compare/ | json_pp
+```
+
 
 ## Convert Tool
 **Url**
@@ -36,7 +42,7 @@
 
 **Input** 
 * `file` : A file object
-* `from_format` : Format from which the file is to be converted
+   * `from_format` : Format from which the file is to be converted
 * `to_format` : Format to which the file is to be converted
 * `cfilename` : Result file name ( with or without extension )
 
@@ -46,7 +52,9 @@
 * `status` : Http Response Status
 
 **Example**
-`curl -X POST -u <admin>:<password> -F "file=@<fileInput>" -F "cfilename=<resultFileNameWithExtension>" -F "from_format=<convertFrom>" -F "to_format=<convertTo>" -H "Accept: application/json" http://localhost:8000/api/convert/ | json_pp`
+```bash
+curl -X POST -u <admin>:<password> -F "file=@<fileInput>" -F "cfilename=<resultFileNameWithExtension>" -F "from_format=<convertFrom>" -F "to_format=<convertTo>" -H "Accept: application/json" http://localhost:8000/api/convert/ | json_pp
+```
 
 ***
 
