@@ -43,7 +43,7 @@ The user can convert from one SPDX file format to another like Tag value file to
 The tool first validates the file whether it is valid or not, and then only call the convert function and return the downloadable file.
 
 **Check License:**
-The user can check compares license text to the SPDX listed licenses . The user inputs the license text to be searched and the tool searches the text in the license list from spdx.org/licenses.
+The user can compares license text to the SPDX listed licenses . The user inputs the license text to be searched and the tool searches the text in the license list from [spdx.org/licenses](https://spdx.org/licenses/).
 
 ## Working of the REST API
 
@@ -51,7 +51,7 @@ The API works the same way as the above tools. You can find about the file input
 
 ## My Work
 
-Here is the [list of commits](https://github.com/spdx/spdx-online-tools/commits?author=rtgdk) to spdx-online-tools and here is the [list of merged pull request](https://github.com/spdx/tools/pulls?q=is%3Apr+is%3Aclosed+author%3Artgdk) made during Google Summer of Code 2017.
+Here is the [list of commits](https://github.com/spdx/spdx-online-tools/commits?author=rtgdk) to spdx-online-tools and here is the [list of merged pull request](https://github.com/spdx/tools/pulls?q=is%3Apr+is%3Aclosed+author%3Artgdk) made in java tools by me during Google Summer of Code 2017.
 
 You can find more about the tool with installation instruction from this [README](https://github.com/spdx/spdx-online-tools/blob/master/README.md)
 
