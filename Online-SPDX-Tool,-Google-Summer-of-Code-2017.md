@@ -47,7 +47,7 @@ The user can compares license text to the SPDX listed licenses . The user inputs
 
 ## Working of the REST API
 
-The API works the same way as the above tools. You can find about the file input fields for the different tools [[here|REST-API-Fields-Request-and-Response]
+The API works the same way as the above tools. You can find about the file input fields for the different tools  [[here | REST-API-Fields-Request-and-Response]]
 
 ## My Work
 
