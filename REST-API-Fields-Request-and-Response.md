@@ -45,6 +45,7 @@ curl -X POST -u <admin>:<password> -F "file1=@<fileInput1>" -F "file2=<fileInput
 * `from_format` : Format from which the file is to be converted (See below for available conversion type)
 * `to_format` : Format to which the file is to be converted
 * `cfilename` : Result file name ( with or without extension )
+* `tagToRdfFormat` : (Optional) Specify the desired output type of RDF ("RDF/XML-ABBREV"; "RDF/XML"; "N-TRIPLET"; "TURTLE"). "RDF/XML-ABBREV" is the default used, if no `tagToRdfFormat` argument provided
 
 **Output** 
 * `result` : A link to the result excel file if files are valid and comparison occurs without raising any error
@@ -61,7 +62,7 @@ curl -X POST -u <admin>:<password> -F "file=@<fileInput>" -F "cfilename=<resultF
 > api/check_license/
 
 **Input**
-* `file` : A file object
+* `file` : A License file object
 
 **Output** 
 * `result` : Result/Errors/Warnings of the Check License
