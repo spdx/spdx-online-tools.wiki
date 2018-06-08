@@ -19,5 +19,7 @@ These features include downloading the edited XML document and making a Pull req
 
 **ToDo:**
 * Add alert when user leaves the editor page.
-* Implement tree editor.
+* Implement tree editor. => In Progress
+* Sync Tree and Text based editor.
 * Implement pull request feature.
+* Implement license search from database.
