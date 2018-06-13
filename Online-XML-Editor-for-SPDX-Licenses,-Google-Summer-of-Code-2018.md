@@ -13,13 +13,11 @@ There are 4 ways by which the user can give the XML input. He can write the XML 
 ### Text Based Editor 
 The text based editor is implemented using CodeMirror which has many features such as autocomplete, code folding, xml beautify, code highlighting, fullscreen editing, trailing space detection etc.
 ### Tree View Editor
-Under Construction.
+The tree editor is suitable for user with little to no experience with XML format. The XML string is first converted to a jquery object then all the children and siblings are traversed using a recursive function. This generates a tree view of the XML document. Using this user can do almost anything such as adding, editing or deleting nodes, attributes and the text inside the tags. 
 ### Extra Features
 These features include downloading the edited XML document and making a Pull request in the `license-list-xml` repository so that the changes can be reviewed and merged.
 
 **ToDo:**
 * Add alert when user leaves the editor page.
-* Implement tree editor. => In Progress
-* Sync Tree and Text based editor.
 * Implement pull request feature.
 * Implement license search from database.
