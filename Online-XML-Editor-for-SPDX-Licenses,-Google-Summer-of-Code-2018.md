@@ -16,5 +16,7 @@ The text editor is implemented using CodeMirror, and comprises of many features 
 The tree editor is suitable for user with little to no experience with XML format. The XML string is first converted to a jquery object then all the children and siblings are traversed using a recursive function. This generates a tree view of the XML document. Using this user can do almost anything such as adding, editing or deleting nodes, attributes and the text inside the tags.
 ### Split View
 This view contains both the text and tree editor side-by-side, so if the user wants to use both editors at the same time. This can be helpful as the user can use the tree editor for editing the XML and can review the resulting XML using the text editor. [#33](https://github.com/spdx/spdx-online-tools/pull/33)
+### GitHub Pull Request Feature
+This feature enables the user to make the pull request to the SPDX `license-list-XML` repository, so that the user can get their changes merged into the repo. They first have to authenticate with the SPDX GitHub app, then fill in the branch name, file name, commit message, PR title, PR body and then using the user's access token and GitHub API the pull request is made.   
 ### Extra Features
 Apart from XML editing there are also some extra features included, like the user can download the edited XML document, they can generate a diff which will show them what changes they have made in the initial XML text, and the validate feature which validates the XML against the SPDX License Schema.
