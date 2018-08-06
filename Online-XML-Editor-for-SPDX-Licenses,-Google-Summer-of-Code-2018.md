@@ -7,6 +7,8 @@ To make it beginner friendly the user is provided with a text based and a tree b
 
 The code for the project can be found at:  [#29](https://github.com/spdx/spdx-online-tools/pull/29), [#30](https://github.com/spdx/spdx-online-tools/pull/30), [#33](https://github.com/spdx/spdx-online-tools/pull/33), [#35](https://github.com/spdx/spdx-online-tools/pull/35), [#36](https://github.com/spdx/spdx-online-tools/pull/36), [#37](https://github.com/spdx/spdx-online-tools/pull/37), [#41](https://github.com/spdx/spdx-online-tools/pull/41)
 
+The live version of the project can be seen here: [http://13.57.134.254/app/xml_upload/](http://13.57.134.254/app/xml_upload/)
+
 ## Project Details
 This section includes the details of how all the features are implemented.
 
