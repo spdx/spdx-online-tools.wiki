@@ -6,7 +6,7 @@ Currently, new license requests are submitted through emails to the SPDX legal t
 
 This project allows license producers to submit new licenses in a more robust and user-friendly way by filling an online form. After submitting a new license, an issue with the license submittal request information is automatically added to the [license-list-XML repository issues list](https://github.com/spdx/license-list-XML/issues). Finally, this project allows any user to check new license requests that have been submitted in the past.
 
-All the written code used to implement these features can be found at: [#38](https://github.com/spdx/spdx-online-tools/pull/38), [#31](https://github.com/spdx/spdx-online-tools/pull/31), [#42](https://github.com/spdx/spdx-online-tools/pull/42).
+All the written code used to implement these features can be found at: [#38](https://github.com/spdx/spdx-online-tools/pull/38), [#31](https://github.com/spdx/spdx-online-tools/pull/31), [#42](https://github.com/spdx/spdx-online-tools/pull/42). The [main branch](https://github.com/spdx/spdx-online-tools/tree/license-submittal) in which the project has been developed, will be merged into the master branch after the conclusion of the GSoC 2018.
 
 ## Working of the new tools
 The usage of the new tools is explained in this section.
