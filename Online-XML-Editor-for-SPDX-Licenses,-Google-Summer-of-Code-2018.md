@@ -9,6 +9,8 @@ The code for the project can be found at:  [#29](https://github.com/spdx/spdx-on
 
 The live version of the project can be seen here: [http://13.57.134.254/app/xml_upload/](http://13.57.134.254/app/xml_upload/)
 
+Demo video explaining about all the features: [YouTube Video](https://youtu.be/2iPTUbBSoC4)
+
 ## Project Details
 This section includes the details of how all the features are implemented.
 
