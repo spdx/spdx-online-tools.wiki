@@ -88,6 +88,6 @@ This task enables the license submittal feature to be able to look for near matc
 
 ## An expression of gratitude
 
-First of all, I would like to thank my mentors [@gary](https://github.com/goneall) and [@techytushar](https://github.com/techytushar) for their continuous guidance and support. I’m so grateful for your assistance. It was a challenging time but you made it easier. Also, I would like to thank the whole SPDX community for being very friendly and providing their valuable feedback on the project.
+First of all, I would like to thank my mentors [@goneall](https://github.com/goneall) and [@techytushar](https://github.com/techytushar) for their continuous guidance and support. I’m so grateful for your assistance. It was a challenging time but you made it easier. Also, I would like to thank the whole SPDX community for being very friendly and providing their valuable feedback on the project.
 
-I had a great time and I wish to stick around as much as I could.
+I had a great time and I wish to stick around as much as I could after the GSoC as well.
