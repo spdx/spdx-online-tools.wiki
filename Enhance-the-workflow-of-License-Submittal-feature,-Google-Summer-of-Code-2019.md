@@ -14,7 +14,7 @@ The project deals with extending the functionality of the license submittal feat
 * [#123](https://github.com/spdx/spdx-online-tools/pull/123) Api for the license submittal feature + tests
 * [#125](https://github.com/spdx/spdx-online-tools/pull/125) Add license request URL to the  generated issue description
 
-* [SPDX License Matcher](https://github.com/Ugtan/spdx-license-matcher) SPDX License Matcher tool
+* [SPDX License Matcher](https://github.com/spdx/spdx-license-matcher) SPDX License Matcher tool
 * [#127](https://github.com/spdx/spdx-online-tools/pull/127) Compare with already submitted licenses as well as rejected licenses
 * [#132](https://github.com/spdx/spdx-online-tools/pull/132) Improve generate XML algorithm and XML formatting of the XML editor.
 * [#128](https://github.com/spdx/spdx-online-tools/pull/128) Enhance check license functionality to check for close matches + Add a diff view for close matches in the license submittal feature and ask the user if changes are substantial + check if the license is already present on the `SPDX license list`.
@@ -40,7 +40,7 @@ Following are the milesones of the project:
 
 
 ## Project Status:
-Two Pull Request([#128](https://github.com/spdx/spdx-online-tools/pull/128) and [#132](https://github.com/spdx/spdx-online-tools/pull/132)) are in the review phase at the time of writing this wiki. Except that I was able to complete all the milestones mentioned above.
+Two Pull Request([#128](https://github.com/spdx/spdx-online-tools/pull/128) and [#132](https://github.com/spdx/spdx-online-tools/pull/132) with last commit [this](https://github.com/spdx/spdx-online-tools/pull/128/commits/33497e34949a315a88634af2a315eb3634cf903b) and [this](https://github.com/spdx/spdx-online-tools/pull/132/commits/7222c290d6f39314533ec41382ff405719aeaa3a) respectively) are in the review phase at the time of writing this wiki. Except that I was able to complete all the milestones mentioned above.
 
 
 ## Project details
@@ -54,7 +54,7 @@ Write well-documented tests to ensure the working of the license submittal API.
 
 ### SPDX license matcher
 
-[SPDX license matcher](https://github.com/Ugtan/spdx-license-matcher) is a command-line tool that matches the license text submitted by the user(via file) against the licenses present on the `SPDX License List`. If a `perfect match` is found, then it reports the license Identifier of the matched license. If a license matches with more than one license, then it returns all the matched license identifiers. The tool also looks for near matches and report differences in the terminal itself.
+[SPDX license matcher](https://github.com/spdx/spdx-license-matcher) is a command-line tool that matches the license text submitted by the user(via file) against the licenses present on the `SPDX License List`. If a `perfect match` is found, then it reports the license Identifier of the matched license. If a license matches with more than one license, then it returns all the matched license identifiers. The tool also looks for near matches and report differences in the terminal itself.
 
 The tool made it easy to check for duplicate and near matches in the license submittal feature.
 
