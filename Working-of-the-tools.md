@@ -79,6 +79,8 @@ and calls [SPDX Python Model][spdx-python-model] for SPDX 3 input.*
 
 The tool is hosted off-site (not on tools.spdx.org) and displayed via iframe.
 
+It is hosted at <https://condots.duckdns.org/>.
+
 ### License requests
 
 A simple HTML form that submits a new license issue to the
