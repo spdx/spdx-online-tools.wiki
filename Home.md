@@ -23,7 +23,7 @@
 - [2017: Online SPDX Tool][gsoc2017]
   - Contributor: Rohit Lodha / Mentors: Phil Ombredanne, Gary O'Neall 
   - Report: [[Online-SPDX-Tool,-Google-Summer-of-Code-2017]]
-- More GSoC contributors at [NTIA Conformance Checker wiki][https://github.com/spdx/ntia-conformance-checker/wiki]
+- More GSoC contributors at [NTIA Conformance Checker wiki][ntia-wiki]
 
 [gsoc2023]: https://summerofcode.withgoogle.com/archive/2023/projects/neMaWSyM
 [gsoc2019t]: https://summerofcode.withgoogle.com/archive/2019/projects/5806125079855104
