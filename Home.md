@@ -8,6 +8,9 @@
 - [2023: Enhancing the SPDX License Submission Online Tool][gsoc2023]
   - Contributor: Vedant Jolly / Mentors: Rohit Lodha, Jilayne Lovejoy
   - Report: [[Enhancing-the-SPDX-License-Submission-Online-Tool:-Improving-Streamlined-License-Compliance,-Google-Summer-of-Code-2023]]
+- [2021: Migrate SPDX Online Tools to Django 3][gsoc2021]
+  - Contributor: Umang Taneja / Mentors: Rohit Lodha, Santiago Torres Arias, Matthew Crawford
+  - Report: [[Migrate-online-tools-to-Django-3-and-add-additional-features-to-python3-branch]]
 - [2019: Registry for License List Namespaces][gsoc2019t]
   - Contributor: Tanjong Agbor Smith / Mentors: Gary O'Neall, Mark Atwood, techytushar
   - Report: [[Registry-and-repository-of-License-List-Namespaces:-GSOC-2019]]
@@ -26,6 +29,7 @@
 - More GSoC contributors at [NTIA Conformance Checker wiki][ntia-wiki]
 
 [gsoc2023]: https://summerofcode.withgoogle.com/archive/2023/projects/neMaWSyM
+[gsoc2021]: https://summerofcode.withgoogle.com/archive/2021/projects/5162625083637760
 [gsoc2019t]: https://summerofcode.withgoogle.com/archive/2019/projects/5806125079855104
 [gsoc2019u]: https://summerofcode.withgoogle.com/archive/2019/projects/5687492043341824
 [gsoc2018g]: https://summerofcode.withgoogle.com/archive/2018/projects/5653041055268864
