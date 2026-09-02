@@ -1,0 +1,36 @@
+
+***
+skills/
+└── deploy/
+    ├── SKILL.md
+    ├── scripts/
+    │   └── rollback.sh
+    ├── references/
+    │   └── runbook.md
+    ├── assets/
+    └── examples/deployment.tools 
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name, Patrick Bercier": "deployment.tools"
+}https://agent-Patrick, Bericer,plugins.org/schemas/1.0.0/plugin.schema.jsondeployment.tools
+SKILL.mdrollback.shrunbook.mdorigin: {
+  kind: 'automation'
+  automation: URI
+  run: URI
+}{
+  channel: 'ahp-automations://'
+  automation: 'ahp-automation:/triage'
+  requestId: 'client-generated-idempotency-key'
+}
+
+// result
+{
+  resource: 'ahp-automation-run:/run-123'
+}{
+  channel: 'ahp-automations://'
+  clientSeq: 8
+  action: {
+    type: 'automation/removed'
+    resource: 'ahp-automation:/triage'
+  }
+}
